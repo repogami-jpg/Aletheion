@@ -1,6 +1,7 @@
 # Aletheion Setup Center v1.3.0-lgpl-e2e Release Notes
 
 - **配布形式**: EXE 版（`AletheionSetupCenter.exe`, `--onedir` / `--noupx`）＋ オフラインペイロード（`app.zip` / `runtime_llama_mit.zip` / `runtime_ffmpeg_lgpl.zip`）
+- **起動方法**: `AletheionSetupCenter_v1.3.0_x64_unsigned.zip` を解凍し、`AletheionSetupCenter\AletheionSetupCenter.exe` をダブルクリックして起動します（※デスクトップショートカットは自動作成されません。詳細は [README.md](README.md) 参照）。
 - **署名状態**: **`NotSigned`**（未署名）
   - 実行時に Windows Defender SmartScreen の警告が表示される場合があります。
   - 実行前に必ず [SHA256SUMS.txt](SHA256SUMS.txt) と一致することを確認してください：
