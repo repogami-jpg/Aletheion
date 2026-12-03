@@ -1,0 +1,16 @@
+# GitHub Releases アセット（大容量バイナリは Releases 添付専用・Git 追跡外）
+release_assets/
+*.zip
+*.exe
+*.msix
+*.gguf
+
+# Python / OS / IDE 一時ファイル
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
+*.log
+Thumbs.db
+.DS_Store
