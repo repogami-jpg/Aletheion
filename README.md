@@ -2,7 +2,8 @@
 
 # Aletheion & Aletheion Setup Center
 
-**API 課金ゼロ・外部送信ゼロ。あなたの NVIDIA GPU で完結する、高精度ローカル AI 音声文字起こし＆日本語翻訳システム**
+**あなたの NVIDIA GPU で完結する、ローカル AI 音声文字起こし＆日本語翻訳システム**  
+**Local AI transcription and Japanese translation powered by your NVIDIA GPU**
 
 [日本語 (README.md)](README.md) | [English (README_EN.md)](README_EN.md)
 
@@ -34,7 +35,7 @@
 
 ## 主な機能
 
-| 機能 | 内容 |
+| 日本語 | English |
 |---|---|
 | **100% ローカル処理・完全オフライン** | 音声・動画・文字起こし・翻訳結果はすべて PC 内で完結。外部 API 送信なし・API 課金なし。 |
 | **Whisper × ローカル LLM 翻訳** | Whisper による高精度文字起こしと、手元の GGUF モデル（`llama.cpp`）による文脈を踏まえた日本語翻訳を連続実行。 |
