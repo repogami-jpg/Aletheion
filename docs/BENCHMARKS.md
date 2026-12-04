@@ -13,6 +13,8 @@
 | **RAM** | 32 GB |
 | **GPU** | NVIDIA GeForce RTX 4070 Laptop GPU (VRAM 8,188 MiB) |
 | **OS** | Windows 10/11 (64-bit) |
+| **使用翻訳方向** | **英語 → 日本語（専用）** |
+| **使用翻訳 LLM** | **PLaMo-3（PLaMo-3-Translate-8B）のみ使用**（※他 LLM は未検証） |
 
 > **注記**：別 PC での実機検証は未実施（`BLOCKED — NO SECOND PC`）です。上記は同一ハードウェア上の実測結果です。
 

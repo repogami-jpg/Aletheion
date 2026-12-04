@@ -2,7 +2,7 @@
 
 # Aletheion & Aletheion Setup Center
 
-**Zero API Cost. Zero Cloud Uploads. 100% Local AI Speech-to-Text & Japanese Translation on Your NVIDIA GPU.**
+**Zero API Cost. Zero Cloud Uploads. 100% Local English-to-Japanese AI Speech-to-Text & Translation on Your NVIDIA GPU (Whisper + PLaMo-3).**
 
 [日本語 (README.md)](README.md) | [English (README_EN.md)](README_EN.md)
 
@@ -76,7 +76,9 @@ The bundled **Aletheion Setup Center** eliminates complex Python/CUDA setup by p
 - **OS**: Windows 10 / 11 (64-bit)
 - **GPU**: NVIDIA GPU (8GB+ VRAM recommended; NVIDIA Driver 551.61+ recommended, < 531.14 unsupported)
 - **RAM / Storage**: 16GB+ RAM recommended / 20GB+ free disk space
-- **AI Models (Distribution Mode B)**: Whisper and LLM (GGUF) models are **not bundled**. Please supply and register your own models in accordance with their respective licenses.
+- **Translation Direction**: **English -> Japanese only** (*Japanese -> English and other language pairs are not supported*).
+- **AI Models (Distribution Mode B)**: Whisper (Large-v3) and the translation LLM (**PLaMo-3-Translate-8B** GGUF) are **not bundled**. Please supply and register your own models in accordance with their respective licenses.
+  - **Important**: Aletheion's translation pipeline and reported results were built and validated **exclusively with PLaMo-3 (PLaMo-3-Translate-8B)**. Other LLM models are unverified.
 
 ---
 
