@@ -1,0 +1,31 @@
+1
+00:00:00,000 --> 00:00:16,000
+Aletheion: 100% Local AI Speech-to-Text & Japanese Translation System with Zero API Cost and Zero External Data Transfer.
+
+2
+00:00:16,000 --> 00:00:32,000
+Main Screen (Mode Setup): Clean 5-tab GUI to select audio/video files and configure your translation workflow.
+
+3
+00:00:32,000 --> 00:00:48,000
+Audio Input & Local Pipeline: FFmpeg (LGPL) normalizes audio strictly offline on your local NVIDIA GPU.
+
+4
+00:00:48,000 --> 00:01:04,000
+Whisper Transcription & Safety Monitor: Real-time GPU/CPU temperature and VRAM monitoring protects your hardware.
+
+5
+00:01:04,000 --> 00:01:20,000
+Local AI Translation & Bilingual Learning: Powered by your own GGUF model (llama.cpp) for consistent Japanese translation.
+
+6
+00:01:20,000 --> 00:01:36,000
+Translation Results & Term Dictionary: Register domain terms and proper nouns to prevent inconsistent translations.
+
+7
+00:01:36,000 --> 00:01:52,000
+Speaker Context & Data Safety: Preserves speaker context and keeps your data/ folder 100% intact even on uninstall.
+
+8
+00:01:52,000 --> 00:02:08,000
+Download Aletheion Setup Center v1.3.0 from GitHub Releases today. Star the repository if you find it useful!
