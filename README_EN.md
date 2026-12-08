@@ -17,9 +17,18 @@
 
 ---
 
-## Demo Video
+## Demo & Live Preview
 
-- **Walkthrough Video (~2 min / Real UI)**: [docs/demo/aletheion_demo.mp4](docs/demo/aletheion_demo.mp4)
+<div align="center">
+
+![Aletheion v2.0 Live Suite Demo](docs/demo/v2_live_demo.gif)
+
+*Place a transparent frame over any game or video. 0.1s persistent local OCR + local LLM displays natural translations in real time (with OBS transparent overlay & shareable URL).*
+
+</div>
+
+- **Quick Install Guide Video (40s)**: [docs/demo/install_guide_demo.mp4](docs/demo/install_guide_demo.mp4)
+- **Full Walkthrough Video (~2 min / Real UI)**: [docs/demo/aletheion_demo.mp4](docs/demo/aletheion_demo.mp4)
 - **Subtitles**: [English Subtitles (SRT)](docs/demo/aletheion_demo_en.srt) / [Japanese Subtitles (SRT)](docs/demo/aletheion_demo_ja.srt)
 
 ---

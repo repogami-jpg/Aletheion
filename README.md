@@ -18,9 +18,18 @@
 
 ---
 
-## デモ動画
+## デモ動画・動作イメージ
 
-- **紹介動画（約 2 分 / 実画面ウォークスルー）**：[docs/demo/aletheion_demo.mp4](docs/demo/aletheion_demo.mp4)
+<div align="center">
+
+![Aletheion v2.0 Live Suite Demo](docs/demo/v2_live_demo.gif)
+
+*海外ゲームの画面に透過枠を重ねるだけ。0.1 秒常駐 OCR ＋ ローカル LLM で自然な日本語訳を自動表示（OBS 背景透過字幕・外部共有 URL 対応）*
+
+</div>
+
+- **インストール〜起動手順動画（40 秒 / 日本語音声付き）**：[docs/demo/install_guide_demo.mp4](docs/demo/install_guide_demo.mp4)
+- **全体紹介動画（約 2 分 / 実画面ウォークスルー）**：[docs/demo/aletheion_demo.mp4](docs/demo/aletheion_demo.mp4)
 - **字幕ファイル**：[日本語字幕 (SRT)](docs/demo/aletheion_demo_ja.srt) / [English Subtitles (SRT)](docs/demo/aletheion_demo_en.srt)
 
 ---
