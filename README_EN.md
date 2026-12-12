@@ -6,14 +6,26 @@
 
 [日本語 (README.md)](README.md) | [English (README_EN.md)](README_EN.md)
 
-[![Release](https://img.shields.io/badge/Release-v1.3.0-00d4ff?style=for-the-badge)](https://github.com/repogami-jpg/Aletheion/releases/tag/v1.3.0)
+[![Release](https://img.shields.io/badge/Release-v2.0.0-00d4ff?style=for-the-badge)](https://github.com/repogami-jpg/Aletheion/releases/tag/v2.0.0)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20(64--bit)-0078D6?style=for-the-badge&logo=windows)](https://github.com/repogami-jpg/Aletheion/releases)
 [![GPU](https://img.shields.io/badge/GPU-NVIDIA%20CUDA-76B900?style=for-the-badge&logo=nvidia)](#system-requirements)
 [![Privacy](https://img.shields.io/badge/Privacy-100%25%20Local%20%2F%20Offline-2ea44f?style=for-the-badge)](PRIVACY_POLICY.md)
 
-[Download (Releases)](https://github.com/repogami-jpg/Aletheion/releases/tag/v1.3.0) ・ [Demo Video](#demo-video) ・ [Install Guide](docs/INSTALL_GUIDE_EN.md) ・ [Benchmarks](docs/BENCHMARKS.md) ・ [License](LICENSE)
+[Download (v2.0.0 Releases)](https://github.com/repogami-jpg/Aletheion/releases/tag/v2.0.0) ・ [Demo Video](#demo--live-preview) ・ [Install Guide](docs/INSTALL_GUIDE_EN.md) ・ [Benchmarks](docs/BENCHMARKS.md) ・ [License](LICENSE)
 
 </div>
+
+---
+
+## 🚀 What's New in v2.0.0 Live Suite (17.4x Faster)
+
+- **PLaMo-3 Full-GPU (`-ngl 99`) + 8x Parallel + 4-Sentence Bundling**: Measured **17.4x faster** on RTX 4070 Laptop GPU (8 GB VRAM) — **0.091s/sentence**, up to **157.9 tok/s**, and **67 °C** peak GPU temperature.
+- **133 Languages**: Any-to-Japanese, Japanese-to-Any, and Any-to-Any with searchable dropdowns.
+- **Drag & Drop Batch Translation**: Drop `.pdf`, `.txt`, or `.srt` files directly onto the window for high-speed batch translation (or drop `.gguf` to launch the local LLM server silently).
+- **Safe URL Translation**: Single-request translation for public web pages and public PDFs (automatically stops on login walls, paywalls, or CAPTCHAs).
+- **Game ROI Auto-OCR, Real-Time Voice Translation (`faster-whisper large-v3-turbo`), and OBS Transparent Overlay / Shareable URL**.
+
+👉 **[Download Aletheion v2.0.0 Live Suite](https://github.com/repogami-jpg/Aletheion/releases/tag/v2.0.0)**
 
 ---
 

@@ -7,14 +7,26 @@
 
 [日本語 (README.md)](README.md) | [English (README_EN.md)](README_EN.md)
 
-[![Release](https://img.shields.io/badge/Release-v1.3.0-00d4ff?style=for-the-badge)](https://github.com/repogami-jpg/Aletheion/releases/tag/v1.3.0)
+[![Release](https://img.shields.io/badge/Release-v2.0.0-00d4ff?style=for-the-badge)](https://github.com/repogami-jpg/Aletheion/releases/tag/v2.0.0)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20(64--bit)-0078D6?style=for-the-badge&logo=windows)](https://github.com/repogami-jpg/Aletheion/releases)
 [![GPU](https://img.shields.io/badge/GPU-NVIDIA%20CUDA-76B900?style=for-the-badge&logo=nvidia)](#必要動作環境)
 [![Privacy](https://img.shields.io/badge/Privacy-100%25%20Local%20%2F%20Offline-2ea44f?style=for-the-badge)](PRIVACY_POLICY.md)
 
-[ダウンロード (Releases)](https://github.com/repogami-jpg/Aletheion/releases/tag/v1.3.0) ・ [デモ動画](#デモ動画) ・ [導入ガイド](docs/INSTALL_GUIDE.md) ・ [性能実績](docs/BENCHMARKS.md) ・ [ライセンス](LICENSE)
+[ダウンロード (v2.0.0 Releases)](https://github.com/repogami-jpg/Aletheion/releases/tag/v2.0.0) ・ [デモ動画](#デモ動画動作イメージ) ・ [導入ガイド](docs/INSTALL_GUIDE.md) ・ [性能実績](docs/BENCHMARKS.md) ・ [ライセンス](LICENSE)
 
 </div>
+
+---
+
+## 🚀 v2.0.0 Live Suite ハイライト（実測 17.4 倍速）
+
+- **PLaMo-3 全層 GPU (`-ngl 99`) ＋ 8 並列 ＋ 4 文まとめ送り**：RTX 4070 Laptop GPU (VRAM 8GB) にて、従来設定比 **17.4 倍速**（1 文あたり **0.091 秒** / 最大 157.9 tok/s / GPU 温度 67 ℃）を実測達成。
+- **133 言語対応**：多言語→日本語 / 日本語→多言語 / 任意言語→任意言語（検索付きプルダウン）。
+- **ドラッグ＆ドロップ（D&D）爆速一括翻訳**：`.pdf` / `.txt` / `.srt` をウィンドウに落とすだけで一括翻訳・自動保存（`.gguf` ドロップで黒い画面なしエコ最速起動）。
+- **🌐 URL 翻訳（安全ガード付き）**：公開 Web ページ・公開 PDF を単発取得してローカル翻訳（認証・課金壁・CAPTCHA は回避せず自動停止）。
+- **ゲーム枠（ROI）自動 OCR 翻訳 ＆ リアルタイム音声翻訳（`faster-whisper large-v3-turbo`）＆ OBS 透過字幕 / 外部共有 URL**。
+
+👉 **[Aletheion v2.0.0 Live Suite をダウンロード](https://github.com/repogami-jpg/Aletheion/releases/tag/v2.0.0)**
 
 ---
 
