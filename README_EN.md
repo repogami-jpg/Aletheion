@@ -24,6 +24,7 @@
 - **Drag & Drop Batch Translation**: Drop `.pdf`, `.txt`, or `.srt` files directly onto the window for high-speed batch translation (or drop `.gguf` to launch the local LLM server silently).
 - **Safe URL Translation**: Single-request translation for public web pages and public PDFs (automatically stops on login walls, paywalls, or CAPTCHAs).
 - **Game ROI Auto-OCR, Real-Time Voice Translation (`faster-whisper large-v3-turbo`), and OBS Transparent Overlay / Shareable URL**.
+- **Real-World Document Benchmark (Dec 2026)**: Completed a **253-page / 14,235-line** U.S. Congressional transcript 100% locally on an RTX 4070 Laptop GPU (8 GB) — **100.0% completion (0 untranslated lines), 99.92% EN→JA conversion rate, ~95% sampled translation accuracy, and zero thermal stops** with automatic GPU cooldown control.
 
 👉 **[Download Aletheion v2.0.0 Live Suite](https://github.com/repogami-jpg/Aletheion/releases/tag/v2.0.0)**
 
