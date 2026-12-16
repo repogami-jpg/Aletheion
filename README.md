@@ -12,6 +12,7 @@
 [![GPU](https://img.shields.io/badge/GPU-NVIDIA%20CUDA-76B900?style=for-the-badge&logo=nvidia)](#必要動作環境)
 [![Privacy](https://img.shields.io/badge/Privacy-100%25%20Local%20%2F%20Offline-2ea44f?style=for-the-badge)](PRIVACY_POLICY.md)
 [![Languages](https://img.shields.io/badge/Languages-133%2F133%20Verified-8b5cf6?style=for-the-badge)](docs/BENCHMARKS.md)
+[![Verified Commits](https://img.shields.io/badge/Commits-SSH%20Verified-2ea44f?style=for-the-badge&logo=github)](https://github.com/repogami-jpg/Aletheion/commits/main)
 
 [ダウンロード (v2.0.0 Releases)](https://github.com/repogami-jpg/Aletheion/releases/tag/v2.0.0) ・ [デモ動画](#デモ動画動作イメージ) ・ [導入ガイド](docs/INSTALL_GUIDE.md) ・ [性能実績](docs/BENCHMARKS.md) ・ [ライセンス](LICENSE)
 
