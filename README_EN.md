@@ -10,6 +10,7 @@
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20(64--bit)-0078D6?style=for-the-badge&logo=windows)](https://github.com/repogami-jpg/Aletheion/releases)
 [![GPU](https://img.shields.io/badge/GPU-NVIDIA%20CUDA-76B900?style=for-the-badge&logo=nvidia)](#system-requirements)
 [![Privacy](https://img.shields.io/badge/Privacy-100%25%20Local%20%2F%20Offline-2ea44f?style=for-the-badge)](PRIVACY_POLICY.md)
+[![Languages](https://img.shields.io/badge/Languages-133%2F133%20Verified-8b5cf6?style=for-the-badge)](docs/BENCHMARKS.md)
 
 [Download (v2.0.0 Releases)](https://github.com/repogami-jpg/Aletheion/releases/tag/v2.0.0) ・ [Demo Video](#demo--live-preview) ・ [Install Guide](docs/INSTALL_GUIDE_EN.md) ・ [Benchmarks](docs/BENCHMARKS.md) ・ [License](LICENSE)
 
