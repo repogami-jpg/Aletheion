@@ -17,6 +17,14 @@
 
 ---
 
+## 🚀 What's New in v2.1.0 (133/133 Languages Verified & 4,136 Words in 54.75s)
+
+- **133 / 133 Languages 100% Verified on Local GPU**: Complete 133-language definitions with script-specific guides and repetition guards for low-resource & multi-script languages (`VERIFIED: 133/133` on RTX 4070 Laptop 8 GB via Ollama `gemma4-e4b-kxl` / `qwen3:8b`).
+- **Under-60-Second Long-Form Benchmark**: PLaMo-3-Translate-8B (`-ngl 99 -np 8 -c 8192`, 8-sentence bundling × 8x parallel) translated **4,136 words in 54.75s (4,532.6 words/min)** at 5,575 MiB VRAM and 65.02 °C GPU temperature.
+- **Universal Local LLM Support & Auto-Detection**: Auto-detects running **KoboldCPP (`:5001`), llama.cpp (`:8080`), Ollama (`:11434`), and LM Studio (`:1234`)** from the GUI, with exponential-backoff retry, per-line fallback re-translation, and Japanese style unification (Auto / Plain / Polite).
+- **URL Translation & Bilingual Pair Learning E2E Verified**: Confirmed clean HTML extraction, CAPTCHA/403 safety stops, domain auto-classification, and Few-Shot example recall.
+- **Reliability Hardening**: OS-level file locking verified on both Windows (`msvcrt.locking`) and Linux WSL2 (`fcntl.flock`), strict RFC 8259 JSON / Unicode surrogate guards, and 100% AST mutation kill rate.
+
 ## 🚀 What's New in v2.0.0 Live Suite (17.4x Faster)
 
 - **PLaMo-3 Full-GPU (`-ngl 99`) + 8x Parallel + 4-Sentence Bundling**: Measured **17.4x faster** on RTX 4070 Laptop GPU (8 GB VRAM) — **0.091s/sentence**, up to **157.9 tok/s**, and **67 °C** peak GPU temperature.
