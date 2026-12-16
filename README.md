@@ -27,6 +27,7 @@
 - **ローカル LLM 汎用対応＆GUI 自動検出**：PLaMo-3 に加え **KoboldCPP (`:5001`) / llama.cpp (`:8080`) / Ollama (`:11434`) / LM Studio (`:1234`)** の自動検出ボタン、通信エラー時の自動リトライ＆失敗行のみ自動再翻訳、文体統一（自動 / 常体 / 敬体）に対応。
 - **URL 翻訳＆対訳学習 E2E 検証 PASS**：HTML 本文抽出・CAPTCHA/403 安全停止・対訳ファイル読込＆自動分類＆Few-Shot お手本引き出しを実測確認。
 - **耐障害性・品質保証**：OS レベル排他ロック（Windows `msvcrt.locking` / Linux WSL2 `fcntl.flock` 実測）、孤立サロゲート・NaN/Inf・境界値ガード、本番無改変 AST 実変異テスト 100% KILLED。
+- **改ざん防止・署名検証（GitHub Verified）**：すべての公式更新コミットに SSH 電子署名（GitHub `Verified`）を付与し、配布パッケージは `SHA256SUMS.txt` による整合性検証に対応。
 
 ## 🚀 v2.0.0 Live Suite ハイライト（実測 17.4 倍速）
 

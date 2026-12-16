@@ -26,6 +26,7 @@
 - **Universal Local LLM Support & Auto-Detection**: Auto-detects running **KoboldCPP (`:5001`), llama.cpp (`:8080`), Ollama (`:11434`), and LM Studio (`:1234`)** from the GUI, with exponential-backoff retry, per-line fallback re-translation, and Japanese style unification (Auto / Plain / Polite).
 - **URL Translation & Bilingual Pair Learning E2E Verified**: Confirmed clean HTML extraction, CAPTCHA/403 safety stops, domain auto-classification, and Few-Shot example recall.
 - **Reliability Hardening**: OS-level file locking verified on both Windows (`msvcrt.locking`) and Linux WSL2 (`fcntl.flock`), strict RFC 8259 JSON / Unicode surrogate guards, and 100% AST mutation kill rate.
+- **Cryptographic Integrity (GitHub Verified)**: Official repository updates are SSH-signed (GitHub `Verified` commits) and release packages include `SHA256SUMS.txt` checksums for tamper verification.
 
 ## 🚀 What's New in v2.0.0 Live Suite (17.4x Faster)
 
