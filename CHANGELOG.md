@@ -6,6 +6,7 @@
 - **ローカル LLM 汎用対応＆GUI 自動検出**：KoboldCPP (`:5001`) / llama.cpp (`:8080`) / Ollama (`:11434`) / LM Studio (`:1234`) の自動検出ボタン、通信エラー時の自動リトライ＆失敗行再翻訳、文体統一（自動 / 常体 / 敬体）を追加。
 - **URL 翻訳＆対訳学習 E2E 検証 PASS**：HTML 本文抽出・CAPTCHA/403 安全停止・対訳自動分類＆Few-Shot 引き出しを実測確認。
 - **品質保証・耐障害性強化**：OS レベル排他ロック（Windows `msvcrt.locking` / Linux WSL2 `fcntl.flock` 実測）、孤立サロゲート・NaN/Inf・境界値ガード、本番無改変 AST 実変異テスト 100% KILLED。
+- **通常版 UX 大幅強化**：`→` 固定・`English（英語）` 形式の 133 言語任意ペア選択 UI（非日英ペア選択時の多言語モデル自動切替）、翻訳完了時の自動要約（`_summary.md`）＆対訳 HTML（`_bilingual.html`）同時生成、推定所要時間プレビュー、出力フォルダワンクリック起動、クリップボード即翻訳トグルを追加。
 
 ## v1.3.0-lgpl-e2e (2026-12-03)
 - FFmpeg LGPLv3 Shared (`win64-lgpl-shared`, `--disable-libx264 --disable-libx265`) 実バイナリをオフラインペイロードへ統合。

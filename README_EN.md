@@ -27,6 +27,7 @@
 - **URL Translation & Bilingual Pair Learning E2E Verified**: Confirmed clean HTML extraction, CAPTCHA/403 safety stops, domain auto-classification, and Few-Shot example recall.
 - **Reliability Hardening**: OS-level file locking verified on both Windows (`msvcrt.locking`) and Linux WSL2 (`fcntl.flock`), strict RFC 8259 JSON / Unicode surrogate guards, and 100% AST mutation kill rate.
 - **Cryptographic Integrity (GitHub Verified)**: Official repository updates are SSH-signed (GitHub `Verified` commits) and release packages include `SHA256SUMS.txt` checksums for tamper verification.
+- **Enhanced Translation UX**: Dual 133-language dropdowns with fixed `→` indicator (`English（英語）` format), optional post-translation auto-summary (`_summary.md`) & side-by-side bilingual HTML (`_bilingual.html`), pre-run workload/ETA preview, one-click output folder launch, and clipboard instant-translate toggle.
 
 ## 🚀 What's New in v2.0.0 Live Suite (17.4x Faster)
 
