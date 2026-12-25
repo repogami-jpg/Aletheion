@@ -51,6 +51,14 @@
 
 *海外ゲームの画面に透過枠を重ねるだけ。0.1 秒常駐 OCR ＋ ローカル LLM で自然な日本語訳を自動表示（OBS 背景透過字幕・外部共有 URL 対応）*
 
+<br/>
+
+### 🖥️ Aletheion 本体 実画面ウォークスルー（全 6 タブ自動切替）
+
+![Aletheion Real GUI Demo](docs/aletheion_real_demo.gif)
+
+*モード・LLM設定 / 対訳学習・詳細設定 / GPU・進捗監視 / 用語辞書DB / 話者別文脈 / URL 翻訳 の全 6 タブを実機キャプチャ*
+
 </div>
 
 - **インストール〜起動手順動画（40 秒 / 日本語音声付き）**：[docs/demo/install_guide_demo.mp4](docs/demo/install_guide_demo.mp4)
